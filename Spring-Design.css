@@ -1,0 +1,237 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-tap-highlight-color: transparent;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #fff3b0, #a8e6cf);
+    cursor: pointer
+}
+
+/* HEADER */
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 1);
+    backdrop-filter: blur(5px);
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    nav a {
+        position: relative;
+        margin: 0 10px;
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+    }
+}
+
+/* Unterstrich-Animation */
+    nav a::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 3%;
+        left: 0;
+        bottom: -5px;
+        background: #ff8fa3;
+        transition: 0.3s;
+    }
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: #ff8fa3;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+@media (max-width: 768px) {
+
+    .hero h2 {
+        font-size: 40px;
+    }
+    .hero p {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    button {
+        padding: 15px 25px;
+        font-size: 16px;
+        border: none;
+        border-radius: 20px;
+        background: #ff8fa3;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+        outline: none;
+    }
+}
+
+/* Glow beim Hover */
+button:hover {
+    background: #ff5d8f;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ff8fa3;
+}
+button:active {
+    transform: scale(0.95);
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    width: 200px;
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card.active{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.2);
+    width: 300px;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.07); rotate(1deg);
+}
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Animation */
+.fade in{
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s ease forwards;
+}
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.flower {
+    position: fixed;
+    top: -50px;
+    width: 30px;
+    height: 30px;
+    background: pink;
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: fall linear infinite;
+}
+
+.flower:nth-child(1) {
+    left: 20%;
+    animation-duration: 8s;
+}
+
+.flower:nth-child(2) {
+    left: 50%;
+    animation-duration: 10s;
+}
+
+.flower:nth-child(3) {
+    left: 80%;
+    animation-duration: 12s;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.dark-mode {
+    background: #222;
+    color: white;
+}
+
+.dark-mode .card {
+    background: #333;
+    color: white;
+}
+
+.dark-mode header {
+    background: rgba(0,0,0,0.6);
+}
+
+body.standard {
+    background: linear-gradient(to bottom, #fff3b0, #a8e6cf);
+}
+
+body.sunset {
+    background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+}
+
+body.nature {
+    background: linear-gradient(to bottom, #c2e9fb, #81a4fd);
+}
+
+@media (max-width: 768px) {
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 80%;
+    }
+}
+
+.div {
+    display: flex;
+    padding: 5px 5px;
+    font-size: 16px;
+}
+

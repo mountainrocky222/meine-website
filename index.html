@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring Magic</title>
+    <link rel="stylesheet" href="Spring-Design.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>🌸Spring Magic</h1>
+    <nav>
+        <a href="#start">Start</a>
+        <a href="about.html">Über mich</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <button onclick="toggleMode()">🌙</button>
+
+    <label>
+        <select onchange="wechselTheme(this.value)">
+            <option value="standard">🌸 Standard</option>
+            <option value="sunset">🌇 Sunset</option>
+            <option value="nature">🌿 Nature</option>
+        </select>
+    </label>
+
+</header>
+
+<section id="start" class="hero fade-in">
+    <h2>Willkommen im Frühling</h2>
+    <p>Frische Farben, neue Energie & gute Laune🌷</p>
+    <button onclick="zeigeNachricht()">Mehr entdecken</button>
+</section>
+
+<section id="natur" class="cards hidden">
+    <div class="card" onclick="karteKlick(this)">
+        <h3>🌼 Blumen</h3>
+        <p>Alles beginnt zu blühen und zu leben.</p>
+    </div>
+
+    <div class="card" onclick="karteKlick(this)">
+        <h3>☀️ Sonne</h3>
+        <p>Warme Tage bringen neue Energie</p>
+    </div>
+
+    <div class="card" onclick="karteKlick(this)">
+        <h3>🌿 Natur</h3>
+        <p>Grün soweit das Auge reicht.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Frühlingsprojekt</p>
+</footer>
+
+<script src="Spring.js"></script>
+<i class="fas fa-leaf"></i>
+
+<section class="flower fade-in">
+    <div class="flower"></div>
+    <div class="flower"></div>
+    <div class="flower"></div>
+</section>
+
+</body>
+</html>
